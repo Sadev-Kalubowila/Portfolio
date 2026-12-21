@@ -16,7 +16,7 @@ function Timeline() {
                         className="vertical-timeline-element--work"
                         contentStyle={{ background: 'white', color: 'rgb(39, 40, 34)' }}
                         contentArrowStyle={{ borderRight: '7px solid  white' }}
-                        date="MAY 2023 - present"
+                        date="MAY 2023 - MAY 2025"
                         iconStyle={{ background: '#5000ca', color: 'rgb(39, 40, 34)' }}
                         icon={<FontAwesomeIcon icon={faBriefcase} />}
                     >
@@ -35,7 +35,7 @@ function Timeline() {
                         <h3 className="vertical-timeline-element-title">Software Engineer- Unity3D</h3>
                         <h4 className="vertical-timeline-element-subtitle">LKSimulations (Pvt) Ltd, Sri Lanka</h4>
                         <p>
-                            Developed various AR & VR applications from marker-based, markerless,web-bassed and social media AR Filters,etc using Meta Quest VR headsets and Leap Motion controllers.
+                            Developed various AR &amp; VR applications from marker-based, markerless,web-bassed and social media AR Filters,etc using Meta Quest VR headsets and Leap Motion controllers.
                         </p>
                     </VerticalTimelineElement>
                     <VerticalTimelineElement
@@ -57,7 +57,7 @@ function Timeline() {
                         icon={<FontAwesomeIcon icon={faBriefcase} />}
                     >
                         <h3 className="vertical-timeline-element-title">Training Electronics Engineer</h3>
-                        <h4 className="vertical-timeline-element-subtitle">A&T Labs (Pvt) Ltd, Sri Lanka</h4>
+                        <h4 className="vertical-timeline-element-subtitle">A&amp;T Labs (Pvt) Ltd, Sri Lanka</h4>
                         <p>
                             Worked on various research related projects ranging AR,electronincs,3D modeling, industrial monitoring, hardware/software/firmware developments, etc.
                         </p>
